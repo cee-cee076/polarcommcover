@@ -9,7 +9,7 @@ body{
 }
 
 .navbar {
-    background-color: rgb(20, 46, 51);
+    background-color: rgb(12, 20, 68);
     padding: 24px;
     display: flex;
     align-items: center;
@@ -27,29 +27,14 @@ body{
     gap: 12px;
 }
 
-.logo-icon {
-    background: whitesmoke;
-    width: 44px;
-    height: 44px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    border-radius: 14px;
-    box-shadow: 0 8px 20px rgba(11,59,95,0.15);
-}
-
 .logo-icon img{
-    width: 38px;
+    width: 55px;
 }
 
 .logo-text h1 {
-    font-size: 1.7rem;
-    font-weight: 700;
+    font-size: 1.4rem;
     letter-spacing: -0.3px;
-    background: linear-gradient(135deg, rgb(70, 143, 119), #1e5a7a);
-    background-clip: text;
-    -webkit-background-clip: text;
-    color: transparent;
+    color: white;
 }
 
 .logo-text span {
@@ -68,14 +53,13 @@ body{
 
 .nav-links a {
     text-decoration: none;
-    font-weight: 500;
-    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size:  13px;
     color: white;
     transition: color 0.2s;
 }
 
 .nav-links a:hover {
-    color: rgb(70, 143, 119);
+    color: rgb(6, 44, 76);
 }
 
 /* HAMBURGER */
@@ -103,9 +87,9 @@ body{
     /* border-radius: 48px; */
     overflow: hidden;
     position: relative;
-    background-image: url('img/Polar-240220-24-scaled.jpg'); /* majestic polar / aurora / communication landscape */
+    background-image: url(img/images.jpeg); /* majestic polar / aurora / communication landscape */
     background-size: cover;
-    background-position: center 30%;
+    background-position: center;
     background-repeat: no-repeat;
     box-shadow: 0 30px 40px -20px rgba(0, 0, 0, 0.25);
 }
@@ -207,7 +191,7 @@ body{
             gap: 28px;
             justify-content: center;
             padding: 56px 0 40px;
-            background-color: rgb(20, 46, 51);
+            background-color: rgb(12, 20, 68);
         }
 
         .feature-card {
@@ -226,7 +210,7 @@ body{
 
         .feature-card i {
             font-size: 2.4rem;
-            color: #1e729b;
+            color: rgb(12, 20, 68);
             margin-bottom: 18px;
         }
 
@@ -252,7 +236,7 @@ body{
         }
 
         .footer a {
-            color: rgb(20, 46, 51);
+            color: rgb(12, 20, 68);
             text-decoration: none;
         }
         
@@ -270,7 +254,7 @@ body{
         position: absolute;
         top: 100%;
         right: 24px;
-        background: rgb(20, 46, 51);
+        background: rgb(12, 20, 68);
         width: 220px;
         flex-direction: column;
         align-items: flex-start;
@@ -295,7 +279,7 @@ body{
     }
 
     .seamless-cta{
-        padding: 70px 0 40px;
+        padding: 50px 0 30px;
     }
 
     .features-row{
